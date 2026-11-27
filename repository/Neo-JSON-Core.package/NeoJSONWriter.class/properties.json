@@ -1,0 +1,19 @@
+{
+	"commentStamp" : "",
+	"super" : "NeoJSONMapper",
+	"category" : "Neo-JSON-Core",
+	"classinstvars" : [ ],
+	"pools" : [ ],
+	"classvars" : [ ],
+	"instvars" : [
+		"writeStream",
+		"prettyPrint",
+		"level",
+		"newLine",
+		"asciiOnly",
+		"writeNil",
+		"floatPrinter"
+	],
+	"name" : "NeoJSONWriter",
+	"type" : "normal"
+}

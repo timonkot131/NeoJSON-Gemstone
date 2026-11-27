@@ -1,0 +1,14 @@
+{
+	"commentStamp" : "",
+	"super" : "NeoJSONTestObject2",
+	"category" : "Neo-JSON-Tests",
+	"classinstvars" : [ ],
+	"pools" : [ ],
+	"classvars" : [ ],
+	"instvars" : [
+		"color",
+		"transparent"
+	],
+	"name" : "NeoJSONTestObject3",
+	"type" : "normal"
+}
